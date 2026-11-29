@@ -1,5 +1,6 @@
 # ML & DL Research Projects:
 
+- [The Polar Express and Muon from Scratch in PyTorch](https://github.com/avikds/the-polar-express-and-muon-from-scratch-in-pytorch)
 - [Visual Autoregressive Modeling (VAR): Next-Scale Prediction from Scratch in PyTorch](https://github.com/avikds/visual-autoregressive-modeling-var-next-scale-prediction-from-scratch-in-pytorch)
 - [Auto-Encoding Variational Bayes from Scratch in PyTorch](https://github.com/avikds/auto-encoding-variational-bayes-from-scratch-in-pytorch)
 - [AlphaGo: Policy Networks, Value Networks and Tree Search from Scratch in PyTorch](https://github.com/avikds/alphago-policy-networks-value-networks-and-tree-search-from-scratch-in-pytorch)
