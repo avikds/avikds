@@ -1,5 +1,6 @@
 # ML & DL Research Projects:
 
+- [Scaling Monosemanticity: Sparse Autoencoders from Scratch in PyTorch](https://github.com/avikds/scaling-monosemanticity-sparse-autoencoders-from-scratch-in-pytorch)
 - [Stable Diffusion 3: Rectified Flow and MM-DiT from Scratch in PyTorch](https://github.com/avikds/stable-diffusion-3-rectified-flow-and-mm-dit-from-scratch-in-pytorch)
 - [The Polar Express and Muon from Scratch in PyTorch](https://github.com/avikds/the-polar-express-and-muon-from-scratch-in-pytorch)
 - [Visual Autoregressive Modeling (VAR): Next-Scale Prediction from Scratch in PyTorch](https://github.com/avikds/visual-autoregressive-modeling-var-next-scale-prediction-from-scratch-in-pytorch)
