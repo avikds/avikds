@@ -1,5 +1,6 @@
 # ML & DL Research Projects:
 
+- [Circuit Tracing: Attribution Graphs from Scratch in PyTorch](https://github.com/avikds/circuit-tracing-attribution-graphs-from-scratch-in-pytorch)
 - [Mean Flows: One-step Generation from Scratch in PyTorch](https://github.com/avikds/mean-flows-one-step-generation-from-scratch-in-pytorch)
 - [Scaling Monosemanticity: Sparse Autoencoders from Scratch in PyTorch](https://github.com/avikds/scaling-monosemanticity-sparse-autoencoders-from-scratch-in-pytorch)
 - [Stable Diffusion 3: Rectified Flow and MM-DiT from Scratch in PyTorch](https://github.com/avikds/stable-diffusion-3-rectified-flow-and-mm-dit-from-scratch-in-pytorch)
