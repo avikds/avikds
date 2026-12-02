@@ -1,5 +1,6 @@
-# ML & DL Research Projects:
+# ML Research Projects:
 
+- [Deep Q-Learning from Pixels from Scratch in PyTorch](https://github.com/avikds/deep-q-learning-from-pixels-from-scratch-in-pytorch)
 - [Circuit Tracing: Attribution Graphs from Scratch in PyTorch](https://github.com/avikds/circuit-tracing-attribution-graphs-from-scratch-in-pytorch)
 - [Mean Flows: One-step Generation from Scratch in PyTorch](https://github.com/avikds/mean-flows-one-step-generation-from-scratch-in-pytorch)
 - [Scaling Monosemanticity: Sparse Autoencoders from Scratch in PyTorch](https://github.com/avikds/scaling-monosemanticity-sparse-autoencoders-from-scratch-in-pytorch)
