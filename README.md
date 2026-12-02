@@ -1,6 +1,5 @@
 # ML & DL Research Projects:
 
-- [Backpropagation (1986) from Scratch in NumPy](https://github.com/avikds/backpropagation-1986-from-scratch-in-numpy)
 - [Circuit Tracing: Attribution Graphs from Scratch in PyTorch](https://github.com/avikds/circuit-tracing-attribution-graphs-from-scratch-in-pytorch)
 - [Mean Flows: One-step Generation from Scratch in PyTorch](https://github.com/avikds/mean-flows-one-step-generation-from-scratch-in-pytorch)
 - [Scaling Monosemanticity: Sparse Autoencoders from Scratch in PyTorch](https://github.com/avikds/scaling-monosemanticity-sparse-autoencoders-from-scratch-in-pytorch)
@@ -10,6 +9,7 @@
 - [Auto-Encoding Variational Bayes from Scratch in PyTorch](https://github.com/avikds/auto-encoding-variational-bayes-from-scratch-in-pytorch)
 - [AlphaGo: Policy Networks, Value Networks and Tree Search from Scratch in PyTorch](https://github.com/avikds/alphago-policy-networks-value-networks-and-tree-search-from-scratch-in-pytorch)
 - [Deep Autoencoders (2006) from Scratch in NumPy](https://github.com/avikds/deep-autoencoders-2006-from-scratch-in-numpy)
+- [Backpropagation (1986) from Scratch in NumPy](https://github.com/avikds/backpropagation-1986-from-scratch-in-numpy)
 - [LeNet-5 from Scratch in NumPy](https://github.com/avikds/lenet-5-from-scratch-in-numpy)
 - [McCulloch-Pitts Neurons: A Binary Adder from Scratch in NumPy](https://github.com/avikds/mcculloch-pitts-neurons-a-binary-adder-from-scratch-in-numpy)
 - [Build and Evaluate a Support Assistant: RAG, Tools and a Release Gate](https://github.com/avikds/build-and-evaluate-a-support-assistant-rag-tools-and-a-release-gate)
