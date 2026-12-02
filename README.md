@@ -1,5 +1,6 @@
 # ML & DL Research Projects:
 
+- [Backpropagation (1986) from Scratch in NumPy](https://github.com/avikds/backpropagation-1986-from-scratch-in-numpy)
 - [Circuit Tracing: Attribution Graphs from Scratch in PyTorch](https://github.com/avikds/circuit-tracing-attribution-graphs-from-scratch-in-pytorch)
 - [Mean Flows: One-step Generation from Scratch in PyTorch](https://github.com/avikds/mean-flows-one-step-generation-from-scratch-in-pytorch)
 - [Scaling Monosemanticity: Sparse Autoencoders from Scratch in PyTorch](https://github.com/avikds/scaling-monosemanticity-sparse-autoencoders-from-scratch-in-pytorch)
