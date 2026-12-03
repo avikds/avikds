@@ -1,5 +1,6 @@
 # ML Research Projects:
 
+- [Finding Structure in Time: Elman's Simple Recurrent Network from Scratch in NumPy](https://github.com/avikds/finding-structure-in-time-elman-s-simple-recurrent-network-from-scratch-in-numpy)
 - [Deep Q-Learning from Pixels from Scratch in PyTorch](https://github.com/avikds/deep-q-learning-from-pixels-from-scratch-in-pytorch)
 - [Circuit Tracing: Attribution Graphs from Scratch in PyTorch](https://github.com/avikds/circuit-tracing-attribution-graphs-from-scratch-in-pytorch)
 - [Mean Flows: One-step Generation from Scratch in PyTorch](https://github.com/avikds/mean-flows-one-step-generation-from-scratch-in-pytorch)
