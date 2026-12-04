@@ -1,5 +1,6 @@
 # ML Research Projects:
 
+- [Tiny Recursive Model (TRM) from Scratch in PyTorch](https://github.com/avikds/tiny-recursive-model-trm-from-scratch-in-pytorch)
 - [Why Diffusion Models Don't Memorize from Scratch in PyTorch](https://github.com/avikds/why-diffusion-models-don-t-memorize-from-scratch-in-pytorch)
 - [Finding Structure in Time: Elman's Simple Recurrent Network from Scratch in NumPy](https://github.com/avikds/finding-structure-in-time-elman-s-simple-recurrent-network-from-scratch-in-numpy)
 - [Deep Q-Learning from Pixels from Scratch in PyTorch](https://github.com/avikds/deep-q-learning-from-pixels-from-scratch-in-pytorch)
