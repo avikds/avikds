@@ -1,5 +1,6 @@
 # ML Research Projects:
 
+- [Layer Normalization from Scratch in PyTorch](https://github.com/avikds/layer-normalization-from-scratch-in-pytorch)
 - [Generative Adversarial Nets from Scratch in PyTorch](https://github.com/avikds/generative-adversarial-nets-from-scratch-in-pytorch)
 - [Sequence to Sequence Learning from Scratch in PyTorch](https://github.com/avikds/sequence-to-sequence-learning-from-scratch-in-pytorch)
 - [Tiny Recursive Model (TRM) from Scratch in PyTorch](https://github.com/avikds/tiny-recursive-model-trm-from-scratch-in-pytorch)
