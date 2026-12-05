@@ -1,5 +1,6 @@
 # ML Research Projects:
 
+- [Generative Adversarial Nets from Scratch in PyTorch](https://github.com/avikds/generative-adversarial-nets-from-scratch-in-pytorch)
 - [Sequence to Sequence Learning from Scratch in PyTorch](https://github.com/avikds/sequence-to-sequence-learning-from-scratch-in-pytorch)
 - [Tiny Recursive Model (TRM) from Scratch in PyTorch](https://github.com/avikds/tiny-recursive-model-trm-from-scratch-in-pytorch)
 - [Why Diffusion Models Don't Memorize from Scratch in PyTorch](https://github.com/avikds/why-diffusion-models-don-t-memorize-from-scratch-in-pytorch)
