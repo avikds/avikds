@@ -1,5 +1,6 @@
 # ML Research Projects:
 
+- [Gated Attention from Scratch in PyTorch](https://github.com/avikds/gated-attention-from-scratch-in-pytorch)
 - [Layer Normalization from Scratch in PyTorch](https://github.com/avikds/layer-normalization-from-scratch-in-pytorch)
 - [Generative Adversarial Nets from Scratch in PyTorch](https://github.com/avikds/generative-adversarial-nets-from-scratch-in-pytorch)
 - [Sequence to Sequence Learning from Scratch in PyTorch](https://github.com/avikds/sequence-to-sequence-learning-from-scratch-in-pytorch)
