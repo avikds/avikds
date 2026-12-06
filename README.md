@@ -1,5 +1,6 @@
 # ML Research Projects:
 
+- [A Neural Probabilistic Language Model (2003) from Scratch in NumPy](https://github.com/avikds/a-neural-probabilistic-language-model-2003-from-scratch-in-numpy)
 - [Gated Attention from Scratch in PyTorch](https://github.com/avikds/gated-attention-from-scratch-in-pytorch)
 - [Layer Normalization from Scratch in PyTorch](https://github.com/avikds/layer-normalization-from-scratch-in-pytorch)
 - [Generative Adversarial Nets from Scratch in PyTorch](https://github.com/avikds/generative-adversarial-nets-from-scratch-in-pytorch)
