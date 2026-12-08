@@ -1,5 +1,6 @@
 # ML Research Projects:
 
+- [KumoRFM-2: A Relational Foundation Model from Scratch in PyTorch](https://github.com/avikds/kumorfm-2-a-relational-foundation-model-from-scratch-in-pytorch)
 - [Dropout from Scratch in PyTorch](https://github.com/avikds/dropout-from-scratch-in-pytorch)
 - [Deep Sparse Rectifier Networks from Scratch in NumPy](https://github.com/avikds/deep-sparse-rectifier-networks-from-scratch-in-numpy)
 - [A Neural Probabilistic Language Model (2003) from Scratch in NumPy](https://github.com/avikds/a-neural-probabilistic-language-model-2003-from-scratch-in-numpy)
