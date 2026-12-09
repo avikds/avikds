@@ -1,5 +1,6 @@
 # ML Research Projects:
 
+- [Parallel Training from Scratch: One Transformer Under Data, ZeRO-3, Tensor, Sequence, Context and Pipeline Parallelism](https://github.com/avikds/parallel-training-from-scratch-data-zero-tensor-sequence-context-pipeline)
 - [Pretraining Data Pipeline from Scratch: From Raw Web Pages to Clean Training Text](https://github.com/avikds/pretraining-data-pipeline-from-scratch-from-raw-web-pages-to-clean-training-text)
 - [Optimal Control from Scratch: From Value Iteration to LQR on an Inverted Pendulum](https://github.com/avikds/optimal-control-from-scratch-from-value-iteration-to-lqr-on-an-inverted-pendulum)
 - [Scaling Laws for Neural Language Models from Scratch in PyTorch](https://github.com/avikds/scaling-laws-for-neural-language-models-from-scratch-in-pytorch)
