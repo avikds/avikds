@@ -1,5 +1,6 @@
 # ML Research Projects:
 
+- [Optimal Control from Scratch: From Value Iteration to LQR on an Inverted Pendulum](https://github.com/avikds/optimal-control-from-scratch-from-value-iteration-to-lqr-on-an-inverted-pendulum)
 - [Scaling Laws for Neural Language Models from Scratch in PyTorch](https://github.com/avikds/scaling-laws-for-neural-language-models-from-scratch-in-pytorch)
 - [KumoRFM-2: A Relational Foundation Model from Scratch in PyTorch](https://github.com/avikds/kumorfm-2-a-relational-foundation-model-from-scratch-in-pytorch)
 - [Dropout from Scratch in PyTorch](https://github.com/avikds/dropout-from-scratch-in-pytorch)
