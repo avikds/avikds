@@ -1,5 +1,6 @@
 # ML Research Projects:
 
+- [Saturation and Normalized Initialization (Glorot and Bengio, 2010) from Scratch in NumPy](https://github.com/avikds/saturation-and-normalized-initialization-glorot-and-bengio-2010-from-scratch-in-numpy)
 - [GPT-1: Generative Pre-Training from Scratch in PyTorch](https://github.com/avikds/gpt-1-generative-pre-training-from-scratch-in-pytorch)
 - [Parallel Training from Scratch: One Transformer Under Data, ZeRO-3, Tensor, Sequence, Context and Pipeline Parallelism](https://github.com/avikds/parallel-training-from-scratch-data-zero-tensor-sequence-context-pipeline)
 - [Pretraining Data Pipeline from Scratch: From Raw Web Pages to Clean Training Text](https://github.com/avikds/pretraining-data-pipeline-from-scratch-from-raw-web-pages-to-clean-training-text)
