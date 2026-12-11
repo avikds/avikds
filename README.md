@@ -1,5 +1,6 @@
 # ML Research Projects:
 
+- [Adam Optimizer from Scratch in PyTorch](https://github.com/avikds/adam-optimizer-from-scratch-in-pytorch)
 - [Proximal Policy Optimization from Scratch in PyTorch](https://github.com/avikds/proximal-policy-optimization-from-scratch-in-pytorch)
 - [Saturation and Normalized Initialization (Glorot and Bengio, 2010) from Scratch in NumPy](https://github.com/avikds/saturation-and-normalized-initialization-glorot-and-bengio-2010-from-scratch-in-numpy)
 - [GPT-1: Generative Pre-Training from Scratch in PyTorch](https://github.com/avikds/gpt-1-generative-pre-training-from-scratch-in-pytorch)
