@@ -1,5 +1,6 @@
 # ML Research Projects:
 
+- [The Perceptron from Scratch in NumPy](https://github.com/avikds/the-perceptron-from-scratch-in-numpy)
 - [Word2Vec from Scratch in PyTorch: Skip-gram, Negative Sampling, Subsampling and Phrases](https://github.com/avikds/word2vec-from-scratch-in-pytorch-skip-gram-negative-sampling-subsampling-and-phrases)
 - [The Hopfield Network from Scratch in NumPy](https://github.com/avikds/the-hopfield-network-from-scratch-in-numpy)
 - [RNNsearch: Learning to Align and Translate from Scratch in PyTorch](https://github.com/avikds/rnnsearch-learning-to-align-and-translate-from-scratch-in-pytorch)
