@@ -1,5 +1,6 @@
 # ML Research Projects:
 
+- [Break the Perceptron: Minsky and Papert's Limits from Scratch in NumPy](https://github.com/avikds/break-the-perceptron-minsky-and-papert-s-limits-from-scratch-in-numpy)
 - [Batch Normalization from Scratch in PyTorch](https://github.com/avikds/batch-normalization-from-scratch-in-pytorch)
 - [Adam Optimizer from Scratch in PyTorch](https://github.com/avikds/adam-optimizer-from-scratch-in-pytorch)
 - [Proximal Policy Optimization from Scratch in PyTorch](https://github.com/avikds/proximal-policy-optimization-from-scratch-in-pytorch)
