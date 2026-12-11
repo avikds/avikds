@@ -1,5 +1,6 @@
 # ML Research Projects:
 
+- [Delving Deep into Rectifiers: PReLU and He Initialization from Scratch in PyTorch](https://github.com/avikds/delving-deep-into-rectifiers-prelu-and-he-initialization-from-scratch-in-pytorch)
 - [Knowledge Distillation from Scratch in PyTorch](https://github.com/avikds/knowledge-distillation-from-scratch-in-pytorch)
 - [Deep Belief Nets from Scratch in NumPy](https://github.com/avikds/deep-belief-nets-from-scratch-in-numpy)
 - [The Neocognitron from Scratch in NumPy](https://github.com/avikds/the-neocognitron-from-scratch-in-numpy)
