@@ -1,5 +1,6 @@
 # ML Research Projects:
 
+- [Deep Belief Nets from Scratch in NumPy](https://github.com/avikds/deep-belief-nets-from-scratch-in-numpy)
 - [The Neocognitron from Scratch in NumPy](https://github.com/avikds/the-neocognitron-from-scratch-in-numpy)
 - [The Perceptron from Scratch in NumPy](https://github.com/avikds/the-perceptron-from-scratch-in-numpy)
 - [Word2Vec from Scratch in PyTorch: Skip-gram, Negative Sampling, Subsampling and Phrases](https://github.com/avikds/word2vec-from-scratch-in-pytorch-skip-gram-negative-sampling-subsampling-and-phrases)
