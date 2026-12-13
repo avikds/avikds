@@ -1,5 +1,6 @@
 # ML Research Projects:
 
+- [Inkling 2 Mini Base from Scratch in PyTorch: A Looped Mixture-of-Experts Decoder, Pruned and Healed](https://github.com/avikds/inkling-2-mini-base-from-scratch-in-pytorch-a-looped-mixture-of-experts-decoder-pruned-and-healed)
 - [Delving Deep into Rectifiers: PReLU and He Initialization from Scratch in PyTorch](https://github.com/avikds/delving-deep-into-rectifiers-prelu-and-he-initialization-from-scratch-in-pytorch)
 - [Knowledge Distillation from Scratch in PyTorch](https://github.com/avikds/knowledge-distillation-from-scratch-in-pytorch)
 - [Deep Belief Nets from Scratch in NumPy](https://github.com/avikds/deep-belief-nets-from-scratch-in-numpy)
