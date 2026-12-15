@@ -1,5 +1,6 @@
 # ML Research Projects:
 
+- [I-JEPA from Scratch in PyTorch: Predicting Target-Block Representations from One Context Block](https://github.com/avikds/i-jepa-from-scratch-in-pytorch-predicting-target-block-representations-from-one-context-block)
 - [Inkling 2 Mini Base from Scratch in PyTorch: A Looped Mixture-of-Experts Decoder, Pruned and Healed](https://github.com/avikds/inkling-2-mini-base-from-scratch-in-pytorch-a-looped-mixture-of-experts-decoder-pruned-and-healed)
 - [Delving Deep into Rectifiers: PReLU and He Initialization from Scratch in PyTorch](https://github.com/avikds/delving-deep-into-rectifiers-prelu-and-he-initialization-from-scratch-in-pytorch)
 - [Knowledge Distillation from Scratch in PyTorch](https://github.com/avikds/knowledge-distillation-from-scratch-in-pytorch)
