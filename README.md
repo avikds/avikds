@@ -1,4 +1,4 @@
-# ML Research Projects:
+# ML Research Projects: 
 
 - [Find the Algorithm Inside a Network: Causal Abstraction and Distributed Alignment Search from Scratch in PyTorch](https://github.com/avikds/find-the-algorithm-inside-a-network-distributed-alignment-search-from-scratch-in-pytorch)
 - [openpilot 1.0 from Scratch in PyTorch: A Small Driving Policy, End to End](https://github.com/avikds/openpilot-1-0-from-scratch-in-pytorch-a-small-driving-policy-end-to-end)
